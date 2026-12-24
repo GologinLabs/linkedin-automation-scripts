@@ -1,0 +1,43 @@
+{
+  "eventId": "EXAMPLE_EVENT_ID",
+  "accountId": "EXAMPLE_ACCOUNT_ID",
+  "workspaceId": "EXAMPLE_WORKSPACE_ID",
+  "type": "message.received",
+  "conversation": {
+    "id": "EXAMPLE_CONVERSATION_ID",
+    "accountId": "EXAMPLE_ACCOUNT_ID",
+    "person": "Example Person",
+    "preview": "Example message text",
+    "unread": true,
+    "at": "2026-01-01T09:00:00.000Z",
+    "sponsored": false,
+    "category": "INBOX,PRIMARY_INBOX",
+    "hasMessages": true,
+    "type": "one_to_one",
+    "participants": [
+      {
+        "profileId": "EXAMPLE_PROFILE_ID",
+        "name": "Example Person",
+        "avatarUrl": "https://example.com/avatar.png"
+      }
+    ],
+    "external": {
+      "threadId": "EXAMPLE_THREAD_ID",
+      "threadUrl": "https://example.com/thread"
+    }
+  },
+  "message": {
+    "id": "EXAMPLE_MESSAGE_ID",
+    "conversationId": "EXAMPLE_CONVERSATION_ID",
+    "senderContactId": "EXAMPLE_CONTACT_ID",
+    "senderName": "Example Person",
+    "fromSelf": false,
+    "subject": null,
+    "text": "Example message text",
+    "at": "2026-01-01T09:00:00.000Z",
+    "external": {
+      "messageId": "EXAMPLE_EXTERNAL_MESSAGE_ID",
+      "senderProfileId": "EXAMPLE_PROFILE_ID"
+    }
+  }
+}
